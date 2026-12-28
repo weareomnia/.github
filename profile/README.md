@@ -12,6 +12,7 @@
   <a href="https://omniakey-com.github.io/ai-agent-api-setup/"><strong>Config Generator</strong></a>
   · <a href="https://github.com/omniakey-com/ai-agent-api-setup">Source</a>
   · <a href="https://omniakey.com">Website</a>
+  · <a href="https://omniakey.com/zh">中文官网</a>
 </p>
 
 ## AI Agent API Setup
